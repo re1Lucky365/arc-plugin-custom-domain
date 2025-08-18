@@ -1,11 +1,11 @@
 {
   "name": "arc-plugin-custom-domain",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "main": "plugins/dns.mjs",
   "scripts": {
     "start": "sandbox"
   },
-  "dependencies": {
+  "devDependencies": {
     "@architect/functions": "^8.1.6",
     "@architect/sandbox": "^6.0.5"
   }
